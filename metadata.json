@@ -1,0 +1,6 @@
+{
+  "name": "CampusHire — Placement Portal with AI Resume Matcher",
+  "description": "A campus placement portal where recruiters publish roles, students apply with resumes, placement officers oversee fairness, and an explainable matching service compares resumes with job descriptions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
